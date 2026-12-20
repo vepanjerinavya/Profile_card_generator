@@ -1,0 +1,18 @@
+USER PROFILE CARD GENERATOR — START HERE
+
+1. Install Node.js 18 or newer.
+2. Open this folder in VS Code.
+3. Open Terminal > New Terminal.
+4. Run: npm install
+5. Run: npm start
+6. Open: http://localhost:3000
+
+The database is created automatically in the data folder.
+Read README.md for API details, project structure and deployment guidance.
+
+GITHUB UPLOAD:
+- Create a new repository on GitHub.
+- Extract this ZIP file.
+- Upload the project files/folders (public, server.js, package.json, README.md, .gitignore, START-HERE.txt).
+- Do NOT upload node_modules or the generated data folder/database.
+- Commit the files.
